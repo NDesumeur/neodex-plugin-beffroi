@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.beffroi",
   "repo": "NDesumeur/neodex-plugin-beffroi",
-  "version": "1.3.0",
-  "sha256": "87dd4d040b52b24333c53dd796b5c171c606ad0e8541e3eff13a2785265f5f5c",
-  "approvedAt": "2026-11-25T17:16:39.638Z",
+  "version": "1.3.1",
+  "sha256": "90152dc11bc2025c92c3de0e9a5c6346de4d5f38a4090c75571ee57efdef4519",
+  "approvedAt": "2026-12-03T13:21:53.800Z",
   "neobase": ">=4.0.0",
-  "signature": "DXeqnSSfkrUM9XmMUECK4W2ntgM5pnFt+VtpZ1NBBOULLnVbdI368u4KCzPuxMYCf1oidfVfDilwowil5EVeAA=="
+  "signature": "9M5+ZK6hJ1m4xHsrLyRRaAQTLsNzsPNzohj2ldep5n0vIUSnr1ObcLs2FmwyY36vpB1DH6Cm7egUZdEI/vypCw=="
 }
